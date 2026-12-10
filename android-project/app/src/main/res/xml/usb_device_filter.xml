@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Genuine Arduino Uno R3 (ATmega16U2 USB-to-Serial, VID 0x2341 = 9025) -->
+    <usb-device vendor-id="9025" product-id="67" />
+    <usb-device vendor-id="9025" product-id="1" />
+    <usb-device vendor-id="9025" product-id="579" />
+    <usb-device vendor-id="9025" />
+
+    <!-- Arduino.org Uno R3 (VID 0x2A03 = 10755) -->
+    <usb-device vendor-id="10755" product-id="67" />
+    <usb-device vendor-id="10755" />
+
+    <!-- Common Arduino-compatible USB-UART chips (CH340, CP2102, FT232R) -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="4292" product-id="60000" />
+    <usb-device vendor-id="1027" product-id="24577" />
+</resources>

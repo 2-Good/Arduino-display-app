@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLED Music Bridge</string>
+    <string name="notification_listener_label">OLED Music Bridge Media Reader</string>
+    <string name="widget_description">Displays current track artwork, song, artist, and progress in compact or expanded layout.</string>
+    <string name="widget_artwork_desc">Track artwork</string>
+    <string name="widget_toggle_mode_desc">Switch compact or expanded widget layout</string>
+</resources>

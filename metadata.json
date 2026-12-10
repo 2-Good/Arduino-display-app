@@ -1,0 +1,6 @@
+{
+  "name": "OLED Music Bridge",
+  "description": "Production Android Kotlin companion app, Arduino Uno R3 SSD1306 receiver sketch, and live protocol simulator for streaming third-party music playback over USB OTG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
